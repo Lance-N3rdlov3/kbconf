@@ -100,6 +100,7 @@ The agent must:
   - MCU reset & flashing: `&bootloader` and `&sys_reset` on both halves
 - **ZMK Studio Control**:
   - Holds `&studio_unlock` — **the only layer on the keyboard permitted to have this key**.
+  - Positioned physically under the **`U`** key (`Row 1, Key 10` on the right half, matching the default Corne Num convention; alternatively under `J` at `Row 2, Key 10`), ensuring quick mnemonic access without accidental activation.
 - **Universal Key Guarantee**:
   - Contains `&kp ESC`, `&kp SPACE`, `&kp LSHFT`, `&kp LCTRL`, `&kp LALT`, `&kp LGUI`, `&kp RET`.
 
